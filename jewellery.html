@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jewellery | ResinArt Studio</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+
+  <!-- Cart JS -->
+  <script src="assets/js/cart.js" defer></script>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-dark glass-navbar fixed-top py-3 px-3 d-flex justify-content-between align-items-center">
+  <div class="d-flex align-items-center">
+    <!-- Drawer icon on the left -->
+    <button class="btn btn-outline-light me-2" data-bs-toggle="offcanvas" data-bs-target="#categoryDrawer">
+      <i class="bi bi-list"></i>
+    </button>
+    <!-- Logo next to drawer -->
+    <a class="navbar-brand mx-auto fs-4" href="home.html">Amber Sheen</a>
+  </div>
+
+  <!-- Right-side buttons: cart and login -->
+  <div>
+    <a href="cart.html" class="btn btn-outline-light me-2"><i class="bi bi-cart"></i></a>
+    <a href="login.html" class="btn btn-outline-light">Login</a>
+  </div>
+</nav>
+
+<!-- ===== OFFCANVAS DRAWER ===== -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="categoryDrawer">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Categories</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="list-unstyled">
+      <li><a href="jewellery.html" class="text-decoration-none d-block py-2">Jewellery</a></li>
+      <li><a href="resin.html" class="text-decoration-none d-block py-2">Resin Art</a></li>
+      <li><a href="customized.html" class="text-decoration-none d-block py-2">Customized</a></li>
+      <li><a href="keychain.html" class="text-decoration-none d-block py-2">Keychains</a></li>
+      <li><a href="bookmarks.html" class="text-decoration-none d-block py-2">Bookmarks</a></li>
+      <li><a href="large.html" class="text-decoration-none d-block py-2">Large Frames</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero-section d-flex align-items-center justify-content-center">
+  <div class="hero-content text-center text-light">
+    <h1>Jewellery Collection</h1>
+    <p>Explore our handcrafted resin jewellery</p>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS GRID ===== -->
+<section class="products-section py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Product 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery1.jpeg" alt="Resin Necklace 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Necklace 1</h6>
+            <p class="price">$50</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Necklace 1"
+              data-price="50"
+              data-image="assets/images/jewellery1.jpeg"
+              data-desc="Handcrafted resin necklace 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery2.jpeg" alt="Resin Earrings 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Earrings 1</h6>
+            <p class="price">$45</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Earrings 1"
+              data-price="45"
+              data-image="assets/images/jewellery2.jpeg"
+              data-desc="Handcrafted resin earrings 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery3.jpeg" alt="Resin Ring 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Ring 1</h6>
+            <p class="price">$30</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Ring 1"
+              data-price="30"
+              data-image="assets/images/jewellery3.jpeg"
+              data-desc="Handcrafted resin ring 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery4.jpeg" alt="Resin Bracelet 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Bracelet 1</h6>
+            <p class="price">$40</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Bracelet 1"
+              data-price="40"
+              data-image="assets/images/jewellery4.jpeg"
+              data-desc="Handcrafted resin bracelet 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery5.jpeg" alt="Resin Bracelet 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Bracelet 1</h6>
+            <p class="price">$40</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Bracelet 1"
+              data-price="40"
+              data-image="assets/images/jewellery4.jpeg"
+              data-desc="Handcrafted resin bracelet 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery6.jpeg" alt="Resin Bracelet 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Bracelet 1</h6>
+            <p class="price">$40</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Bracelet 1"
+              data-price="40"
+              data-image="assets/images/jewellery4.jpeg"
+              data-desc="Handcrafted resin bracelet 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery7.jpeg" alt="Resin Bracelet 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Bracelet 1</h6>
+            <p class="price">$40</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Bracelet 1"
+              data-price="40"
+              data-image="assets/images/jewellery4.jpeg"
+              data-desc="Handcrafted resin bracelet 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+ <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery8.jpeg" alt="Resin Bracelet 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Bracelet 1</h6>
+            <p class="price">$40</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Bracelet 1"
+              data-price="40"
+              data-image="assets/images/jewellery4.jpeg"
+              data-desc="Handcrafted resin bracelet 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery9.jpeg" alt="Resin Bracelet 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Bracelet 1</h6>
+            <p class="price">$40</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Bracelet 1"
+              data-price="40"
+              data-image="assets/images/jewellery4.jpeg"
+              data-desc="Handcrafted resin bracelet 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery10.jpeg" alt="Resin Bracelet 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Bracelet 1</h6>
+            <p class="price">$40</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Bracelet 1"
+              data-price="40"
+              data-image="assets/images/jewellery4.jpeg"
+              data-desc="Handcrafted resin bracelet 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery11.jpeg" alt="Resin Bracelet 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Bracelet 1</h6>
+            <p class="price">$40</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Bracelet 1"
+              data-price="40"
+              data-image="assets/images/jewellery4.jpeg"
+              data-desc="Handcrafted resin bracelet 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-6 col-lg-4">
+        <div class="product-card">
+          <img src="assets/images/jewellery12.jpeg" alt="Resin Bracelet 1" class="img-fluid rounded">
+          <div class="product-info mt-2 text-center">
+            <h6>Resin Bracelet 1</h6>
+            <p class="price">$40</p>
+            <button class="btn btn-shop w-100 add-to-cart"
+              data-name="Resin Bracelet 1"
+              data-price="40"
+              data-image="assets/images/jewellery4.jpeg"
+              data-desc="Handcrafted resin bracelet 1">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <!-- Add more products here... -->
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer py-4">
+  <div class="container text-center">
+    <p class="mb-2">© 2026 ResinArt Studio. All rights reserved.</p>
+    <div class="social-icons">
+      <a href="#"><i class="bi bi-facebook mx-2"></i></a>
+      <a href="#"><i class="bi bi-instagram mx-2"></i></a>
+      <a href="#"><i class="bi bi-twitter mx-2"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Offcanvas Link Navigation Script -->
+<script>
+  // Select all links inside the offcanvas drawer
+  const drawerLinks = document.querySelectorAll('#categoryDrawer a');
+
+  drawerLinks.forEach(link => {
+    link.addEventListener('click', function (e) {
+      const offcanvasEl = document.getElementById('categoryDrawer');
+      const bsOffcanvas = bootstrap.Offcanvas.getInstance(offcanvasEl);
+      if (bsOffcanvas) {
+        bsOffcanvas.hide();
+      }
+      // Navigate immediately
+      window.location.href = this.href;
+    });
+  });
+</script>
+
+</body>
+</html>

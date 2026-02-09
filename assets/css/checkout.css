@@ -1,0 +1,141 @@
+/* ===== GOOGLE FONTS ===== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@500;600&display=swap');
+
+/* ===== GLOBAL ===== */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background: url('../images/background.jpeg') center/cover no-repeat;
+  color: #ffffff;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: rgba(30, 26, 71, 0.9);
+  backdrop-filter: blur(15px);
+}
+
+.navbar .nav-link {
+  color: #ffffff !important;
+  margin: 0 10px;
+}
+
+.navbar .nav-link.active {
+  color: #a855f7 !important;
+  font-weight: 600;
+}
+
+.navbar .navbar-brand {
+  color: #ffffff !important;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+}
+
+/* ===== PAGE TITLE ===== */
+.container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-family: 'Playfair Display', serif;
+  color: #ffffff;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+/* ===== CHECKOUT FORM ===== */
+.checkout-form {
+  background: rgba(30,26,71,0.9);
+  backdrop-filter: blur(15px);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.checkout-form h5 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.checkout-form .form-control,
+.checkout-form .form-select,
+.checkout-form textarea {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.4);
+  color: #ffffff;
+}
+
+.checkout-form .form-control:focus,
+.checkout-form .form-select:focus,
+.checkout-form textarea:focus {
+  outline: none;
+  border-color: #a855f7;
+  box-shadow: none;
+}
+
+/* ===== Place Order Button ===== */
+.btn-place-order {
+  background-color: #a855f7;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.btn-place-order:hover {
+  background-color: #9333ea;
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* ===== ORDER SUMMARY ===== */
+.order-summary {
+  background: rgba(30,26,71,0.9);
+  backdrop-filter: blur(15px);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.order-summary h5 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.summary-item {
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: rgba(30,26,71,0.9);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 991px) {
+  .checkout-form, .order-summary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .checkout-form input,
+  .checkout-form textarea,
+  .checkout-form select {
+    font-size: 0.9rem;
+  }
+  .btn-place-order {
+    padding: 10px 0;
+  }
+}

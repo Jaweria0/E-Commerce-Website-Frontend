@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Admin</h2>
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Products</li>
+            <li>Orders</li>
+            <li>Customers</li>
+            <li>Settings</li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+
+        <header class="page-header">
+            <h1>Dashboard</h1>
+            <p>Overview of your store</p>
+        </header>
+
+        <!-- Stats -->
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Products</h3>
+                <p>64</p>
+            </div>
+            <div class="stat-card">
+                <h3>Total Orders</h3>
+                <p>1,248</p>
+            </div>
+            <div class="stat-card">
+                <h3>Total Revenue</h3>
+                <p>Rs. 18,450</p>
+            </div>
+            <div class="stat-card">
+                <h3>Active Users</h3>
+                <p>312</p>
+            </div>
+        </section>
+
+        <!-- Chart -->
+        <section class="chart-box">
+            <h2>Monthly Sales</h2>
+            <canvas id="salesChart"></canvas>
+        </section>
+
+        <!-- Table -->
+        <section class="table-box">
+            <h2>Recent Orders</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#1021</td>
+                        <td>Ayesha</td>
+                        <td>Rs. 1,200</td>
+                        <td class="done">Completed</td>
+                    </tr>
+                    <tr>
+                        <td>#1022</td>
+                        <td>Ali</td>
+                        <td>Rs. 750</td>
+                        <td class="pending">Pending</td>
+                    </tr>
+                    <tr>
+                        <td>#1023</td>
+                        <td>Sara</td>
+                        <td>Rs. 2,100</td>
+                        <td class="done">Completed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+</div>
+
+<!-- ✅ Chart.js CDN (CORRECT ONE) -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- ✅ Your dashboard JS -->
+<script src="../assets/js/dashboard.js"></script>
+
+</body>
+</html>

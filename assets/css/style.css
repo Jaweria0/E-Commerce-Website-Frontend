@@ -1,0 +1,118 @@
+/* ===== BACKGROUND ===== */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Resin-art AI-generated background */
+  background-image: url('../images/background.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ===== GLASSY CARD ===== */
+.auth-card {
+  width: 90%;           /* smaller width for mobile & desktop */
+  max-width: 380px;     /* reduced max-width */
+  padding: 1.8rem 1.5rem; /* reduce padding */
+  background: rgba(255, 255, 255, 0.25); /* light glassy */
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  color: #fff;
+
+  /* make sure card adjusts to screen height */
+  max-height: 95vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ===== HEADINGS ===== */
+.auth-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.6rem;
+}
+
+/* ===== INPUTS ===== */
+.input-group-text {
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.4);
+  border-right: none;
+  color: #fff;
+  border-radius: 10px 0 0 10px;
+  font-size: 1rem;
+}
+
+.form-control {
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 0 10px 10px 0;
+  padding: 10px; /* slightly smaller */
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.form-control::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.form-control:focus {
+  border-color: #FFD166;
+  box-shadow: 0 0 0 2px rgba(255,209,102,0.25);
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+}
+
+/* ===== BUTTON ===== */
+.btn-login {
+  background-color: #721de9c2; /* solid decent color */
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 10px; /* reduced padding */
+  font-weight: 600;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* ===== LINKS ===== */
+.auth-link {
+  color: #ffd166cc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+/* ===== MOBILE & RESPONSIVE ===== */
+@media (max-width: 500px) {
+  .auth-card {
+    width: 95%;
+    padding: 1.5rem 1rem;
+  }
+
+  .auth-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .btn-login {
+    font-size: 0.95rem;
+    padding: 9px;
+  }
+}

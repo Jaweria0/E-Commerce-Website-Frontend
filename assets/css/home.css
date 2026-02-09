@@ -1,0 +1,129 @@
+/* ===== HERO SECTION ===== */
+.hero-section {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: url('../images/background.jpeg') center/cover no-repeat;
+  position: relative;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: #ffffff;
+}
+
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* ===== PRODUCTS SECTION ===== */
+.products-section {
+  padding: 80px 0;
+}
+
+/* ✅ THIS WAS MISSING — HORIZONTAL GRID FIX */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  align-items: stretch;
+}
+
+/* ===== PRODUCT CARD ===== */
+.product-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 22px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* IMAGE — FULLY VISIBLE */
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background: rgba(0, 0, 0, 0.18);
+  padding: 12px;
+  border-top-left-radius: 22px;
+  border-top-right-radius: 22px;
+  transition: transform 0.35s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+}
+
+.product-card:hover img {
+  transform: scale(1.04);
+}
+
+/* ===== PRODUCT INFO ===== */
+.product-info {
+  padding: 16px 20px 22px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-info h6 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 991px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .product-card img {
+    height: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+
+  .product-info h6 {
+    font-size: 1rem;
+  }
+}

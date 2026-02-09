@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - Resin Art Shop</title>
+  <!-- Common CSS -->
+  <link href="assets/css/common.css" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Cart CSS -->
+  <link rel="stylesheet" href="assets/css/cart.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="home.html">Ambersheen</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Title -->
+  <div class="container my-5">
+    <h2>Your Shopping Cart</h2>
+
+    <!-- Cart Table -->
+    <div class="table-responsive">
+      <table class="table align-middle">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Subtotal</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="cart-body">
+          <!-- JS will populate cart items here -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Cart Summary -->
+    <div class="d-flex justify-content-end mt-4 flex-wrap">
+      <div class="cart-summary" id="cart-summary">
+        <!-- JS will populate summary here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Resin Art Shop. All rights reserved.
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Cart JS -->
+  <script>
+    const cartBody = document.getElementById('cart-body');
+    const cartSummary = document.getElementById('cart-summary');
+
+    function renderCart() {
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      cartBody.innerHTML = '';
+      let subtotal = 0;
+
+      cart.forEach((item, index) => {
+        const itemSubtotal = item.price * item.quantity;
+        subtotal += itemSubtotal;
+
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>
+            <div class="product-cell">
+              <div class="product-image-container">
+                <img src="${item.image}" alt="${item.name}">
+              </div>
+              <div class="product-info">
+                <span class="product-name">${item.name}</span>
+                ${item.desc ? `<span class="product-desc">${item.desc}</span>` : ''}
+              </div>
+            </div>
+          </td>
+          <td>$${item.price}</td>
+          <td><input type="number" class="form-control" value="${item.quantity}" min="1" data-index="${index}"></td>
+          <td>$${itemSubtotal}</td>
+          <td><button class="btn btn-danger btn-sm" data-index="${index}">Remove</button></td>
+        `;
+        cartBody.appendChild(tr);
+      });
+
+      const shipping = cart.length > 0 ? 10 : 0;
+      const total = subtotal + shipping;
+
+      cartSummary.innerHTML = `
+        <h5>Cart Total</h5>
+        <hr>
+        <p class="d-flex justify-content-between">Subtotal: <span>$${subtotal}</span></p>
+        <p class="d-flex justify-content-between">Shipping: <span>$${shipping}</span></p>
+        <p class="d-flex justify-content-between fw-bold">Total: <span>$${total}</span></p>
+        <button class="btn" ${cart.length === 0 ? 'disabled' : ''} id="checkout-btn">Proceed to Checkout</button>
+      `;
+
+      // Checkout button functionality
+      const checkoutBtn = document.getElementById('checkout-btn');
+      if (checkoutBtn) {
+        checkoutBtn.addEventListener('click', () => {
+          window.location.href = 'checkout.html'; // redirect to checkout page
+        });
+      }
+
+      // Quantity change event
+      document.querySelectorAll('.table input[type="number"]').forEach(input => {
+        input.addEventListener('change', e => {
+          const index = e.target.dataset.index;
+          const value = parseInt(e.target.value);
+          if (value < 1) {
+            e.target.value = 1;
+            return;
+          }
+          cart[index].quantity = value;
+          localStorage.setItem('cart', JSON.stringify(cart));
+          renderCart();
+        });
+      });
+
+      // Remove button event
+      document.querySelectorAll('.btn-danger').forEach(btn => {
+        btn.addEventListener('click', e => {
+          const index = e.target.dataset.index;
+          cart.splice(index, 1);
+          localStorage.setItem('cart', JSON.stringify(cart));
+          renderCart();
+        });
+      });
+    }
+
+    // Render cart on page load
+    renderCart();
+  </script>
+</body>
+</html>

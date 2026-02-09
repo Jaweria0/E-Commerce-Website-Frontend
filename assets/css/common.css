@@ -1,0 +1,150 @@
+/* ===== GOOGLE FONTS ===== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@500;600&display=swap');
+
+/* ===== GLOBAL ===== */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background-color: #2e1a47; /* fallback */
+  color: #ffffff;
+}
+
+/* ===== GLASS NAVBAR ===== */
+.glass-navbar {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== BUTTONS ===== */
+.btn-shop {
+  background-color: #a855f7;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 14px;
+  padding: 10px 20px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-shop:hover {
+  background-color: #9333ea;
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* ===== GLASS CARDS ===== */
+.auth-card,
+.glass-sidebar,
+.product-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 22px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== LINKS ===== */
+.auth-link,
+.category-item a,
+.footer a {
+  color: #ffd166;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.auth-link:hover,
+.category-item a:hover,
+.footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* ===== SIDEBAR / DRAWER ===== */
+.offcanvas {
+  width: 260px; /* drawer width */
+  background: rgba(255, 255, 255, 0.12); /* glass effect */
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+.offcanvas .offcanvas-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.offcanvas .offcanvas-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+.offcanvas-body ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.offcanvas-body ul li {
+  margin-bottom: 8px;
+}
+
+.offcanvas-body ul li a {
+  display: block;
+  padding: 10px 14px;
+  font-weight: 500;
+  font-size: 1.05rem;
+  color: #ffd166ba;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.offcanvas-body ul li a:hover {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 14px;
+  padding: 25px 0;
+  margin-top: 60px;
+  text-align: center;
+}
+
+.footer p {
+  margin-bottom: 8px;
+}
+
+.footer .social-icons i {
+  font-size: 1.25rem;
+  color: #ffd166;
+  margin: 0 6px;
+  transition: all 0.3s ease;
+}
+
+.footer .social-icons i:hover {
+  color: #ffffff;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 991px) {
+  .glass-sidebar {
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmarks | ResinArt Studio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-dark glass-navbar fixed-top py-3 px-3 d-flex justify-content-between align-items-center">
+    <div class="d-flex align-items-center">
+      <button class="btn btn-outline-light me-2" data-bs-toggle="offcanvas" data-bs-target="#categoryDrawer">
+        <i class="bi bi-list"></i>
+      </button>
+      <a class="navbar-brand fs-4" href="index.html">Ambersheen</a>
+    </div>
+
+    <div>
+      <a href="cart.html" class="btn btn-outline-light me-2">
+        <i class="bi bi-cart"></i>
+      </a>
+      <a href="login.html" class="btn btn-outline-light">Login</a>
+    </div>
+  </nav>
+
+  <!-- ===== OFFCANVAS ===== -->
+ <div class="offcanvas offcanvas-start" tabindex="-1" id="categoryDrawer">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Categories</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="list-unstyled">
+      <li><a href="jewellery.html" class="text-decoration-none d-block py-2">Jewellery</a></li>
+      <li><a href="resin.html" class="text-decoration-none d-block py-2">Resin Art</a></li>
+      <li><a href="custom.html" class="text-decoration-none d-block py-2">Customized</a></li>
+      <li><a href="keychain.html" class="text-decoration-none d-block py-2">Keychains</a></li>
+      <li><a href="bookmark.html" class="text-decoration-none d-block py-2">Bookmarks</a></li>
+      <li><a href="large.html" class="text-decoration-none d-block py-2">Large Frames</a></li>
+    </ul>
+  </div>
+</div>
+
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero-section d-flex align-items-center justify-content-center">
+    <div class="hero-content text-center text-light">
+      <h1>Resin Bookmarks</h1>
+      <p>Elegant handcrafted bookmarks for book lovers</p>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS GRID ===== -->
+  <section class="products-section py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Bookmark 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark1.jpeg" class="img-fluid rounded" alt="Bookmark 1">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 1</h6>
+              <p class="price">$6</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 1"
+                 data-price="6"
+                 data-image="assets/images/bookmark1.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark2.jpeg" class="img-fluid rounded" alt="Bookmark 2">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 2</h6>
+              <p class="price">$7</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 2"
+                 data-price="7"
+                 data-image="assets/images/bookmark2.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark3.jpeg" class="img-fluid rounded" alt="Bookmark 3">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 3</h6>
+              <p class="price">$6</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 3"
+                 data-price="6"
+                 data-image="assets/images/bookmark3.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 4 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark4.jpeg" class="img-fluid rounded" alt="Bookmark 4">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 4</h6>
+              <p class="price">$8</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 4"
+                 data-price="8"
+                 data-image="assets/images/bookmark4.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 5 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark5.jpeg" class="img-fluid rounded" alt="Bookmark 5">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 5</h6>
+              <p class="price">$7</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 5"
+                 data-price="7"
+                 data-image="assets/images/bookmark5.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 6 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark6.jpeg" class="img-fluid rounded" alt="Bookmark 6">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 6</h6>
+              <p class="price">$6</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 6"
+                 data-price="6"
+                 data-image="assets/images/bookmark6.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 7 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark7.jpeg" class="img-fluid rounded" alt="Bookmark 7">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 7</h6>
+              <p class="price">$8</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 7"
+                 data-price="8"
+                 data-image="assets/images/bookmark7.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 8 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark8.jpeg" class="img-fluid rounded" alt="Bookmark 8">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 8</h6>
+              <p class="price">$9</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 8"
+                 data-price="9"
+                 data-image="assets/images/bookmark8.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 9 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark9.jpeg" class="img-fluid rounded" alt="Bookmark 9">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 9</h6>
+              <p class="price">$7</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 9"
+                 data-price="7"
+                 data-image="assets/images/bookmark9.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 10 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark10.jpeg" class="img-fluid rounded" alt="Bookmark 10">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 10</h6>
+              <p class="price">$8</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 10"
+                 data-price="8"
+                 data-image="assets/images/bookmark10.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 11 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark11.jpeg" class="img-fluid rounded" alt="Bookmark 11">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 11</h6>
+              <p class="price">$9</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 11"
+                 data-price="9"
+                 data-image="assets/images/bookmark11.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmark 12 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="product-card">
+            <img src="assets/images/bookmark12.jpeg" class="img-fluid rounded" alt="Bookmark 12">
+            <div class="product-info mt-2 text-center">
+              <h6>Resin Bookmark 12</h6>
+              <p class="price">$10</p>
+              <a href="#" class="btn btn-shop w-100 add-to-cart"
+                 data-name="Resin Bookmark 12"
+                 data-price="10"
+                 data-image="assets/images/bookmark12.jpeg"
+                 data-desc="Elegant handcrafted bookmark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer py-4 text-center">
+    <div class="container">
+      <p>© 2026 ResinArt Studio. All rights reserved.</p>
+      <div class="social-icons mt-2">
+        <a href="#"><i class="bi bi-facebook mx-2"></i></a>
+        <a href="#"><i class="bi bi-instagram mx-2"></i></a>
+        <a href="#"><i class="bi bi-twitter mx-2"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Cart JS -->
+  <script src="assets/js/cart.js"></script>
+
+</body>
+</html>
